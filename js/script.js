@@ -295,5 +295,55 @@
     }, { threshold: 0.15 }).observe(enquirySection);
   }
 
+  var eventsRail = document.getElementById('eventsRail');
+  var eventsSlides = eventsRail ? Array.prototype.slice.call(eventsRail.querySelectorAll('.event-slide')) : [];
+  var eventsDots = Array.prototype.slice.call(document.querySelectorAll('.events-dot'));
+  var eventsCounter = document.getElementById('eventsCounter');
+  var eventsPrev = document.getElementById('eventsPrev');
+  var eventsNext = document.getElementById('eventsNext');
+  var activeEvent = 0;
+
+  function setActiveEvent(index) {
+    activeEvent = Math.max(0, Math.min(eventsSlides.length - 1, index));
+    if (eventsCounter) eventsCounter.textContent = String(activeEvent + 1).padStart(2, '0') + ' / ' + String(eventsSlides.length).padStart(2, '0');
+    eventsDots.forEach(function (dot, i) { dot.classList.toggle('active', i === activeEvent); });
+    if (eventsPrev) eventsPrev.disabled = activeEvent === 0;
+    if (eventsNext) eventsNext.disabled = activeEvent === eventsSlides.length - 1;
+  }
+
+  function goToEvent(index) {
+    if (!eventsRail || !eventsSlides[index]) return;
+    eventsRail.scrollTo({ left: eventsSlides[index].offsetLeft - eventsRail.offsetLeft, behavior: reducedMotion ? 'auto' : 'smooth' });
+    setActiveEvent(index);
+  }
+
+  if (eventsRail && eventsSlides.length) {
+    setActiveEvent(0);
+    var railTicking = false;
+    eventsRail.addEventListener('scroll', function () {
+      if (railTicking) return;
+      railTicking = true;
+      requestAnimationFrame(function () {
+        var nearest = 0;
+        var best = Infinity;
+        eventsSlides.forEach(function (slide, i) {
+          var distance = Math.abs(slide.offsetLeft - eventsRail.offsetLeft - eventsRail.scrollLeft);
+          if (distance < best) { best = distance; nearest = i; }
+        });
+        setActiveEvent(nearest);
+        railTicking = false;
+      });
+    }, { passive: true });
+    if (eventsPrev) eventsPrev.addEventListener('click', function () { goToEvent(activeEvent - 1); });
+    if (eventsNext) eventsNext.addEventListener('click', function () { goToEvent(activeEvent + 1); });
+    eventsDots.forEach(function (dot) {
+      dot.addEventListener('click', function () { goToEvent(parseInt(dot.getAttribute('data-index'), 10) || 0); });
+    });
+    eventsRail.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowRight') { event.preventDefault(); goToEvent(activeEvent + 1); }
+      if (event.key === 'ArrowLeft') { event.preventDefault(); goToEvent(activeEvent - 1); }
+    });
+  }
+
   document.getElementById('year').textContent = String(new Date().getFullYear());
 })();

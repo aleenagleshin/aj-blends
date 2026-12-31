@@ -110,34 +110,51 @@
       </div>
     </section>
 
-    <section class="section events-section" id="events">
-      <div class="container">
-        <div class="section-head center reveal">
-          <p class="eyebrow center-eyebrow"><span class="eyebrow-line"></span>Our Events<span class="eyebrow-line"></span></p>
-          <h2>These are our events</h2>
-          <p class="section-sub">Weddings across faiths, milestone parties and corporate gatherings.</p>
+    <section class="events-section" id="events">
+      <div class="events-sticky-head">
+        <div class="container events-head-inner">
+          <div class="events-head-text">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>Our Events</p>
+            <h2>These are our events</h2>
+          </div>
+          <div class="events-controls">
+            <span class="events-counter" id="eventsCounter">01 / 04</span>
+            <button type="button" class="events-arrow" id="eventsPrev" aria-label="Previous event chapter">&#8249;</button>
+            <button type="button" class="events-arrow" id="eventsNext" aria-label="Next event chapter">&#8250;</button>
+          </div>
         </div>
-        <div class="events-grid">
-          <article class="event-card reveal">
-            <span class="event-num">01</span>
-            <h3>Weddings</h3>
-            <p>Hindu &middot; Christian &middot; Muslim &middot; Intercast &middot; Destination &middot; Outdoor &middot; Engagements</p>
-          </article>
-          <article class="event-card reveal">
-            <span class="event-num">02</span>
-            <h3>Milestone Celebrations</h3>
-            <p>Birthdays &middot; Children's Parties &middot; Anniversaries &middot; Baby Showers &middot; Choroonu Sadhya &middot; Theme Parties</p>
-          </article>
-          <article class="event-card reveal">
-            <span class="event-num">03</span>
-            <h3>Community &amp; School</h3>
-            <p>Community Gatherings &middot; School Events &middot; Events Elam</p>
-          </article>
-          <article class="event-card reveal">
-            <span class="event-num">04</span>
-            <h3>Corporate &amp; Brand</h3>
-            <p>Corporate Events &middot; Conferences &middot; Trade Shows &middot; Marketing Events</p>
-          </article>
+      </div>
+
+      <div class="events-rail" id="eventsRail" tabindex="0" aria-label="Event categories, swipe or use arrow keys">
+        <article class="event-slide reveal" data-num="01">
+          <span class="event-tag">Chapter 01 &middot; Ceremonies</span>
+          <h3>Weddings</h3>
+          <p>Hindu &middot; Christian &middot; Muslim &middot; Intercast &middot; Destination &middot; Outdoor &middot; Engagements</p>
+        </article>
+        <article class="event-slide reveal" data-num="02">
+          <span class="event-tag">Chapter 02 &middot; Milestones</span>
+          <h3>Celebrations</h3>
+          <p>Birthdays &middot; Children's Parties &middot; Anniversaries &middot; Baby Showers &middot; Choroonu Sadhya &middot; Theme Parties</p>
+        </article>
+        <article class="event-slide reveal" data-num="03">
+          <span class="event-tag">Chapter 03 &middot; Together</span>
+          <h3>Community &amp; School</h3>
+          <p>Community Gatherings &middot; School Events &middot; Events Elam</p>
+        </article>
+        <article class="event-slide reveal" data-num="04">
+          <span class="event-tag">Chapter 04 &middot; Business</span>
+          <h3>Corporate &amp; Brand</h3>
+          <p>Corporate Events &middot; Conferences &middot; Trade Shows &middot; Marketing Events</p>
+        </article>
+      </div>
+
+      <div class="container events-rail-footer">
+        <span class="events-hint">Swipe to explore</span>
+        <div class="events-dots" id="eventsDots" aria-label="Choose event chapter">
+          <button type="button" class="events-dot active" data-index="0" aria-label="Weddings"></button>
+          <button type="button" class="events-dot" data-index="1" aria-label="Celebrations"></button>
+          <button type="button" class="events-dot" data-index="2" aria-label="Community and School"></button>
+          <button type="button" class="events-dot" data-index="3" aria-label="Corporate and Brand"></button>
         </div>
       </div>
     </section>
