@@ -1,0 +1,45 @@
+AJ Blends — AI Image Prompt Guide
+=================================
+Style direction for ALL images: editorial wedding photography, soft pastel sage green and warm gold palette, natural daylight, elegant, refined, cinematic, photorealistic, no text, no watermark, no logos. Show an inclusive blend of Hindu, Christian, Muslim, intercast and destination celebrations — not one community only.
+
+Replace the JPGs at these exact paths with the generated images.
+
+assets/images/hero-wedding.jpg
+  Wide 16:9 hero. A joyful interfaith wedding couple at an elegant outdoor reception stage, bride in a graceful ivory-gold gown with subtle floral detailing, groom in a tailored sage-green bandhgala, diverse guests celebrating around them, white florals, greenery and warm gold candlelight, soft pastel green and gold palette, airy daylight, space on the left for headline text, editorial photography.
+
+assets/images/about-aj-blends.jpg
+  Portrait 4:5. Behind-the-scenes styling detail of a multi-faith celebration table: pastel sage linen, gold-rimmed verses, white roses, jasmine, candles and a small decorative thali beside a floral cross motif and a lantern, symbolising Hindu, Christian and Muslim traditions together, overhead editorial shot.
+
+assets/images/about-overlap.jpg
+  Square 1:1. Close-up of a bride and groom's hands during a blended wedding ceremony, gold bangles, delicate hand embroidery and a soft floral bouquet, warm natural light, pastel green and gold tones, intimate documentary photography.
+
+assets/images/band-celebrations.jpg
+  Ultra-wide 21:9 parallax banner. A grand yet tasteful blended wedding stage with white florals, hanging greenery, warm gold lights and a diverse celebration gathering, subtle Hindu, Christian and Muslim decorative accents combined harmoniously, no single religion dominating, cinematic wide composition, centre clear for overlaid heading.
+
+assets/images/band-destination.jpg
+  Ultra-wide 21:9 parallax banner. A destination wedding mandap/pavilion by a serene lakeside or heritage palace at golden hour, pastel sage drapes, gold fairy lights, floral aisle, guests in colourful festive attire, serene luxury travel-editorial mood, centre clear for overlaid heading.
+
+assets/gallery/concept-01.jpg
+  A Christian wedding altar styled with white lilies, olive greenery and soft gold candles, elegant pew decor, pastel green and ivory palette, editorial photography.
+
+assets/gallery/concept-02.jpg
+  A Muslim wedding nikah seating decorated with pastel sage drapes, gold lanterns, white roses and ornate cushions, refined intimate setting, editorial photography.
+
+assets/gallery/concept-03.jpg
+  A Hindu wedding mandap with modern pastel green florals, marigold accents and gold detailing, tasteful minimal styling, editorial photography.
+
+assets/gallery/concept-04.jpg
+  An intercast interfaith wedding couple portrait at a heritage courtyard, bride in ivory-gold attire, groom in sage-green formal wear, blended floral decor, warm sunset light, editorial photography.
+
+assets/gallery/concept-05.jpg
+  A destination wedding reception setup on a terrace overlooking the sea, sage-green linen tables, gold tableware, floral centrepieces, fairy lights, dusk glow, travel-editorial photography.
+
+assets/gallery/concept-06.jpg
+  A festive celebration table for a milestone birthday or anniversary, pastel green backdrop, gold balloons and floral arch, elegant modern party styling, editorial photography.
+
+Notes
+-----
+- Use one consistent style across all images so the site feels cohesive.
+- Keep the centre of the two band images relatively uncluttered for the overlaid text.
+- Keep the left side of hero-wedding.jpg softly open for the headline.
+- Current files are temporary vector concept placeholders until replaced.
