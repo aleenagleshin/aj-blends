@@ -99,13 +99,30 @@
   }
 
   var filterButtons = document.querySelectorAll('.filter-btn');
-  var serviceCards = document.querySelectorAll('.service-item');
+  var serviceGroups = document.querySelectorAll('.service-group');
+  function setGroupOpen(group, open) {
+    var head = group.querySelector('.service-group-head');
+    var body = group.querySelector('.service-group-body');
+    if (!head || !body) return;
+    head.setAttribute('aria-expanded', String(open));
+    body.hidden = !open;
+  }
+  serviceGroups.forEach(function (group) {
+    var head = group.querySelector('.service-group-head');
+    if (head) {
+      head.addEventListener('click', function () {
+        setGroupOpen(group, head.getAttribute('aria-expanded') !== 'true');
+      });
+    }
+  });
   filterButtons.forEach(function (button) {
     button.addEventListener('click', function () {
       var filter = button.getAttribute('data-filter');
       filterButtons.forEach(function (btn) { btn.classList.toggle('active', btn === button); });
-      serviceCards.forEach(function (card) {
-        card.hidden = filter !== 'all' && card.getAttribute('data-category') !== filter;
+      serviceGroups.forEach(function (group) {
+        var match = filter === 'all' || group.getAttribute('data-category') === filter;
+        group.hidden = !match;
+        setGroupOpen(group, filter !== 'all' && match);
       });
     });
   });
@@ -130,7 +147,11 @@
           found = true;
         }
       });
-      if (found) showToast(service + ' added to your enquiry');
+      if (found) {
+        var picker = document.getElementById('servicesPicker');
+        if (picker) picker.open = true;
+        showToast(service + ' added to your enquiry');
+      }
       document.getElementById('enquiry').scrollIntoView({ behavior: 'smooth' });
     });
   });
