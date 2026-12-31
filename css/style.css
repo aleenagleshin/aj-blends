@@ -181,6 +181,13 @@ body.reveal-ready .gallery-grid .gallery-item:nth-child(even) { transition-delay
   border: 1px solid var(--gold); color: var(--green);
   display: grid; place-items: center;
   font-family: var(--serif); font-size: 25px; letter-spacing: 0.04em;
+  animation: ajFlow 2.4s ease-in-out infinite;
+}
+@keyframes ajFlow {
+  0% { transform: translateY(-18px); opacity: 0; }
+  25% { opacity: 1; }
+  75% { opacity: 1; }
+  100% { transform: translateY(18px); opacity: 0; }
 }
 
 .about { background: var(--ivory); }
