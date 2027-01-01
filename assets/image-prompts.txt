@@ -4,7 +4,7 @@ Style direction for ALL images: editorial wedding photography, soft pastel sage 
 
 Replace the JPGs at these exact paths with the generated images.
 
-assets/images/hero-wedding.jpg
+assets/images/hero-wedding.jpeg
   Wide 16:9 hero. A joyful interfaith wedding couple at an elegant outdoor reception stage, bride in a graceful ivory-gold gown with subtle floral detailing, groom in a tailored sage-green bandhgala, diverse guests celebrating around them, white florals, greenery and warm gold candlelight, soft pastel green and gold palette, airy daylight, space on the left for headline text, editorial photography.
 
 assets/images/about-aj-blends.jpg
