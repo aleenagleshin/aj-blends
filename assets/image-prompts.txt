@@ -13,10 +13,10 @@ assets/images/about-aj-blends.jpg
 assets/images/about-overlap.jpg
   Square 1:1. Close-up of a bride and groom's hands during a blended wedding ceremony, gold bangles, delicate hand embroidery and a soft floral bouquet, warm natural light, pastel green and gold tones, intimate documentary photography.
 
-assets/images/band-celebrations.jpg
+assets/images/band-celebrations.jpeg
   Ultra-wide 21:9 parallax banner. A grand yet tasteful blended wedding stage with white florals, hanging greenery, warm gold lights and a diverse celebration gathering, subtle Hindu, Christian and Muslim decorative accents combined harmoniously, no single religion dominating, cinematic wide composition, centre clear for overlaid heading.
 
-assets/images/band-destination.jpg
+assets/images/band-destination.jpeg
   Ultra-wide 21:9 parallax banner. A destination wedding mandap/pavilion by a serene lakeside or heritage palace at golden hour, pastel sage drapes, gold fairy lights, floral aisle, guests in colourful festive attire, serene luxury travel-editorial mood, centre clear for overlaid heading.
 
 assets/gallery/concept-01.jpg
