@@ -239,13 +239,14 @@ body.reveal-ready .gallery-grid .gallery-item:nth-child(even) { transition-delay
 .interlude-content { position: relative; z-index: 2; padding: 70px 0; text-shadow: 0 2px 24px rgba(20, 35, 26, 0.42); }
 .interlude-content .eyebrow { justify-content: center; }
 .interlude-content h2 { font-size: clamp(2.2rem, 4.4vw, 3.6rem); font-weight: 500; }
-.interlude-fixed {
-  background-image: var(--band-img);
-  background-attachment: fixed;
-  background-position: center;
-  background-size: cover;
+.interlude-fixed { background-image: none; }
+.interlude-fixed .interlude-media {
+  display: block; position: absolute; inset: 0; clip-path: inset(0);
 }
-.interlude-fixed .interlude-media { display: none; }
+.interlude-fixed .interlude-media img {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+  object-fit: cover; transform: none !important; will-change: auto;
+}
 
 .events-section {
   background: var(--green-deep); color: var(--white);
