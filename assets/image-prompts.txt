@@ -41,5 +41,5 @@ Notes
 -----
 - Use one consistent style across all images so the site feels cohesive.
 - Keep the centre of the two band images relatively uncluttered for the overlaid text.
-- Keep the left side of hero-wedding.jpg softly open for the headline.
+- Keep the left side of hero-wedding.jpeg softly open for the headline.
 - Current files are temporary vector concept placeholders until replaced.
