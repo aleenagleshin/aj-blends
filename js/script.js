@@ -317,6 +317,16 @@
     setActiveEvent(index);
   }
 
+  var eventsTimer;
+  function stopEventsAuto() { clearInterval(eventsTimer); }
+  function startEventsAuto() {
+    if (reducedMotion || eventsSlides.length < 2) return;
+    stopEventsAuto();
+    eventsTimer = setInterval(function () {
+      goToEvent((activeEvent + 1) % eventsSlides.length);
+    }, 3000);
+  }
+
   if (eventsRail && eventsSlides.length) {
     setActiveEvent(0);
     var railTicking = false;
@@ -334,15 +344,22 @@
         railTicking = false;
       });
     }, { passive: true });
-    if (eventsPrev) eventsPrev.addEventListener('click', function () { goToEvent(activeEvent - 1); });
-    if (eventsNext) eventsNext.addEventListener('click', function () { goToEvent(activeEvent + 1); });
+    if (eventsPrev) eventsPrev.addEventListener('click', function () { goToEvent(activeEvent - 1); startEventsAuto(); });
+    if (eventsNext) eventsNext.addEventListener('click', function () { goToEvent(activeEvent + 1); startEventsAuto(); });
     eventsDots.forEach(function (dot) {
-      dot.addEventListener('click', function () { goToEvent(parseInt(dot.getAttribute('data-index'), 10) || 0); });
+      dot.addEventListener('click', function () { goToEvent(parseInt(dot.getAttribute('data-index'), 10) || 0); startEventsAuto(); });
     });
     eventsRail.addEventListener('keydown', function (event) {
-      if (event.key === 'ArrowRight') { event.preventDefault(); goToEvent(activeEvent + 1); }
-      if (event.key === 'ArrowLeft') { event.preventDefault(); goToEvent(activeEvent - 1); }
+      if (event.key === 'ArrowRight') { event.preventDefault(); goToEvent(activeEvent + 1); startEventsAuto(); }
+      if (event.key === 'ArrowLeft') { event.preventDefault(); goToEvent(activeEvent - 1); startEventsAuto(); }
     });
+    eventsRail.addEventListener('mouseenter', stopEventsAuto);
+    eventsRail.addEventListener('mouseleave', startEventsAuto);
+    eventsRail.addEventListener('touchstart', stopEventsAuto, { passive: true });
+    eventsRail.addEventListener('touchend', startEventsAuto, { passive: true });
+    eventsRail.addEventListener('focusin', stopEventsAuto);
+    eventsRail.addEventListener('focusout', startEventsAuto);
+    startEventsAuto();
   }
 
   document.getElementById('year').textContent = String(new Date().getFullYear());
