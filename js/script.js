@@ -1,8 +1,8 @@
 (function () {
   'use strict';
 
-  var DUMMY_WHATSAPP = '919846664317';
-  var DUMMY_EMAIL = 'hello@ajblends.example';
+  var WHATSAPP_NUMBER = '919846664317';
+  var EMAIL_ADDRESS = 'hello@ajblends.example';
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var revealItems = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
@@ -205,8 +205,8 @@
 
     enquiryText = getFormState().text;
     var type = getFormState().eventType;
-    whatsappBtn.href = 'https://wa.me/' + DUMMY_WHATSAPP + '?text=' + encodeURIComponent(enquiryText);
-    emailBtn.href = 'mailto:' + DUMMY_EMAIL + '?subject=' + encodeURIComponent('AJ Blends Enquiry - ' + type) + '&body=' + encodeURIComponent(enquiryText);
+    whatsappBtn.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(enquiryText);
+    emailBtn.href = 'mailto:' + EMAIL_ADDRESS + '?subject=' + encodeURIComponent('AJ Blends Enquiry - ' + type) + '&body=' + encodeURIComponent(enquiryText);
 
     form.hidden = true;
     successPanel.hidden = false;
@@ -224,10 +224,10 @@
       navigator.clipboard.writeText(enquiryText).then(function () {
         showToast('Enquiry details copied');
       }).catch(function () {
-        showToast('Copy unavailable — please use WhatsApp or Email');
+        showToast('Copy unavailable â€” please use WhatsApp or Email');
       });
     } else {
-      showToast('Copy unavailable — please use WhatsApp or Email');
+      showToast('Copy unavailable â€” please use WhatsApp or Email');
     }
   });
 
@@ -235,13 +235,6 @@
     link.addEventListener('click', function (event) {
       event.preventDefault();
       showToast('Add your ' + link.getAttribute('data-placeholder-link') + ' link in index.html');
-    });
-  });
-
-  document.querySelectorAll('[data-dummy-contact]').forEach(function (link) {
-    link.addEventListener('click', function (event) {
-      event.preventDefault();
-      showToast('Demo contact — replace it in index.html and js/script.js');
     });
   });
 
@@ -364,3 +357,6 @@
 
   document.getElementById('year').textContent = String(new Date().getFullYear());
 })();
+
+
+
