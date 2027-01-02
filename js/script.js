@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var DUMMY_WHATSAPP = '910000000000';
+  var DUMMY_WHATSAPP = '919846664317';
   var DUMMY_EMAIL = 'hello@ajblends.example';
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
